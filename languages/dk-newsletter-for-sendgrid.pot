@@ -1,0 +1,2602 @@
+# Copyright (C) 2026 DK New Media
+# This file is distributed under the GPL-2.0-or-later.
+msgid ""
+msgstr ""
+"Project-Id-Version: DK Newsletter for SendGrid 1.0.0\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/dk-newsletter-for-sendgrid\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"POT-Creation-Date: 2026-11-19T19:44:23+00:00\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"X-Generator: WP-CLI 2.12.0\n"
+"X-Domain: dk-newsletter-for-sendgrid\n"
+
+#. Plugin Name of the plugin
+#: dk-newsletter-for-sendgrid.php
+msgid "DK Newsletter for SendGrid"
+msgstr ""
+
+#. Author URI of the plugin
+#: dk-newsletter-for-sendgrid.php
+msgid "https://dknewmedia.com/?utm_source=wordpress.org&utm_medium=plugin&utm_campaign=dk-newsletter-for-sendgrid&utm_content=author"
+msgstr ""
+
+#. Description of the plugin
+#: dk-newsletter-for-sendgrid.php
+msgid "Lists, subscriber preferences, campaigns, and email templates, sent through your own SendGrid account. Sending stays off until you enable it."
+msgstr ""
+
+#. Author of the plugin
+#: dk-newsletter-for-sendgrid.php
+msgid "DK New Media"
+msgstr ""
+
+#: includes/class-admin.php:19
+#: includes/class-admin.php:20
+msgid "DK Newsletter"
+msgstr ""
+
+#: includes/class-admin.php:27
+#: includes/class-admin.php:276
+msgid "Dashboard"
+msgstr ""
+
+#: includes/class-admin.php:28
+#: includes/class-admin.php:339
+#: includes/class-admin.php:533
+msgid "Campaigns"
+msgstr ""
+
+#: includes/class-admin.php:29
+#: includes/class-admin.php:342
+#: includes/class-admin.php:561
+#: includes/class-admin.php:1023
+msgid "Lists"
+msgstr ""
+
+#: includes/class-admin.php:30
+#: includes/class-admin.php:338
+#: includes/class-admin.php:592
+#: includes/class-admin.php:682
+#: includes/class-dashboard-widget.php:234
+#: includes/class-dashboard-widget.php:276
+msgid "Subscribers"
+msgstr ""
+
+#: includes/class-admin.php:31
+#: includes/class-admin.php:340
+#: includes/class-admin.php:635
+msgid "Emails"
+msgstr ""
+
+#: includes/class-admin.php:32
+#: includes/class-admin.php:343
+#: includes/class-admin.php:659
+msgid "Log"
+msgstr ""
+
+#: includes/class-admin.php:33
+#: includes/class-admin.php:672
+msgid "Settings"
+msgstr ""
+
+#: includes/class-admin.php:151
+msgid "An email is selected."
+msgstr ""
+
+#: includes/class-admin.php:152
+#: includes/class-admin.php:859
+msgid "Select an email."
+msgstr ""
+
+#: includes/class-admin.php:153
+msgid "The selected email needs a subject."
+msgstr ""
+
+#: includes/class-admin.php:154
+msgid "Publish the email before a campaign can send it."
+msgstr ""
+
+#: includes/class-admin.php:181
+#: includes/class-admin.php:644
+#: includes/class-admin.php:2003
+msgid "You cannot manage DK Newsletter for SendGrid."
+msgstr ""
+
+#: includes/class-admin.php:204
+msgid "You cannot preview this message."
+msgstr ""
+
+#: includes/class-admin.php:216
+msgid "Save the campaign before previewing it."
+msgstr ""
+
+#: includes/class-admin.php:220
+msgid "This subscriber would not receive this digest. None of their categories had a post in the current window."
+msgstr ""
+
+#: includes/class-admin.php:229
+msgid "Save the email before previewing it."
+msgstr ""
+
+#: includes/class-admin.php:254
+#: includes/class-admin.php:1554
+msgid "sending is turned off"
+msgstr ""
+
+#: includes/class-admin.php:257
+msgid "no API key is saved"
+msgstr ""
+
+#: includes/class-admin.php:260
+msgid "no transactional email is selected"
+msgstr ""
+
+#. translators: %s: linked reasons system mail cannot be sent
+#: includes/class-admin.php:268
+#, php-format
+msgid "System messages cannot be sent. WordPress email is set to go through SendGrid, but %s."
+msgstr ""
+
+#: includes/class-admin.php:269
+msgid " and "
+msgstr ""
+
+#. translators: %s: link to the Enable sending setting
+#: includes/class-admin.php:281
+#, php-format
+msgid "%s Campaigns can be scheduled. Nothing is delivered."
+msgstr ""
+
+#: includes/class-admin.php:282
+msgid "Sending is off."
+msgstr ""
+
+#: includes/class-admin.php:288
+msgid "Publish the email preferences page before you send a marketing message. Transactional mail does not use that page."
+msgstr ""
+
+#. translators: 1: company name setting link, 2: postal address setting link
+#: includes/class-admin.php:294
+#, php-format
+msgid "Add a %1$s and %2$s in Settings before you schedule a campaign. CAN-SPAM requires both in every commercial email."
+msgstr ""
+
+#: includes/class-admin.php:295
+#: includes/class-admin.php:1137
+#: includes/class-admin.php:1198
+#: includes/class-admin.php:1449
+msgid "company name"
+msgstr ""
+
+#: includes/class-admin.php:296
+#: includes/class-admin.php:1138
+#: includes/class-admin.php:1199
+#: includes/class-admin.php:1450
+msgid "postal address"
+msgstr ""
+
+#. translators: %s: privacy policy URL setting link
+#: includes/class-admin.php:305
+#, php-format
+msgid "Add a %s before you send a marketing message."
+msgstr ""
+
+#: includes/class-admin.php:306
+#: includes/class-admin.php:1148
+#: includes/class-admin.php:1218
+#: includes/class-admin.php:1469
+msgid "privacy policy URL"
+msgstr ""
+
+#: includes/class-admin.php:312
+#: includes/class-admin.php:538
+msgid "SendGrid did not return clicked links. The API key needs permission to read email activity."
+msgstr ""
+
+#: includes/class-admin.php:337
+#: includes/class-dashboard-widget.php:57
+msgid "List Growth"
+msgstr ""
+
+#: includes/class-admin.php:341
+#: includes/class-dashboard-widget.php:44
+msgid "Emails Sent"
+msgstr ""
+
+#. translators: %s: date and time
+#: includes/class-admin.php:378
+#, php-format
+msgid "Scheduler last checked in at %s."
+msgstr ""
+
+#: includes/class-admin.php:390
+#: includes/class-admin.php:412
+#: includes/class-admin.php:1005
+#: includes/class-list-table-lists.php:38
+#: includes/class-list-table-subscribers.php:86
+#: includes/class-subscribers.php:162
+msgid "Subscribed"
+msgstr ""
+
+#: includes/class-admin.php:391
+#: includes/class-admin.php:1004
+#: includes/class-dashboard-widget.php:235
+#: includes/class-dashboard-widget.php:276
+#: includes/class-list-table-subscribers.php:87
+#: includes/class-subscribers.php:161
+msgid "Pending"
+msgstr ""
+
+#: includes/class-admin.php:392
+#: includes/class-admin.php:1006
+#: includes/class-list-table-lists.php:39
+#: includes/class-list-table-subscribers.php:88
+#: includes/class-subscribers.php:126
+#: includes/class-subscribers.php:163
+msgid "Unsubscribed"
+msgstr ""
+
+#: includes/class-admin.php:393
+#: includes/class-admin.php:412
+#: includes/class-list-table-lists.php:40
+#: includes/class-list-table-subscribers.php:89
+#: includes/class-subscribers.php:130
+#: includes/class-subscribers.php:158
+msgid "Hard bounced"
+msgstr ""
+
+#: includes/class-admin.php:399
+msgid "Joined in 7 days"
+msgstr ""
+
+#: includes/class-admin.php:400
+msgid "Left in 7 days"
+msgstr ""
+
+#: includes/class-admin.php:406
+#: includes/class-list-table-lists.php:80
+#: includes/class-list-table-subscribers.php:104
+msgid "All lists"
+msgstr ""
+
+#: includes/class-admin.php:409
+msgid "No lists yet."
+msgstr ""
+
+#: includes/class-admin.php:412
+#: includes/class-admin.php:863
+#: includes/class-formidable-action.php:61
+msgid "List"
+msgstr ""
+
+#: includes/class-admin.php:427
+msgid "All campaigns"
+msgstr ""
+
+#: includes/class-admin.php:430
+msgid "No campaigns yet."
+msgstr ""
+
+#: includes/class-admin.php:437
+#: includes/class-admin.php:884
+#: includes/class-admin.php:1061
+#: includes/class-list-table-log.php:112
+msgid "Campaign"
+msgstr ""
+
+#: includes/class-admin.php:437
+#: includes/class-admin.php:480
+#: includes/class-admin.php:824
+#: includes/class-admin.php:999
+#: includes/class-admin.php:1376
+#: includes/class-admin.php:1534
+#: includes/class-email-blocks.php:211
+#: includes/class-list-table-campaigns.php:51
+#: includes/class-list-table-campaigns.php:64
+#: includes/class-list-table-subscribers.php:36
+#: includes/class-public-front.php:383
+#: includes/class-tracking.php:24
+#: assets/editor.js:346
+msgid "Email"
+msgstr ""
+
+#: includes/class-admin.php:437
+#: includes/class-list-table-campaigns.php:52
+#: includes/class-list-table-campaigns.php:65
+#: includes/class-list-table-campaigns.php:92
+msgid "Schedule"
+msgstr ""
+
+#: includes/class-admin.php:437
+#: includes/class-admin.php:1002
+#: includes/class-admin.php:1241
+#: includes/class-list-table-emails.php:38
+#: includes/class-list-table-log.php:36
+#: includes/class-list-table-subscribers.php:38
+msgid "Status"
+msgstr ""
+
+#: includes/class-admin.php:437
+#: includes/class-list-table-campaigns.php:67
+msgid "Next run"
+msgstr ""
+
+#: includes/class-admin.php:437
+#: includes/class-admin.php:493
+#: includes/class-admin.php:919
+#: includes/class-dashboard-widget.php:323
+#: includes/class-list-table-campaigns.php:54
+#: includes/class-list-table-log.php:63
+#: includes/class-list-table-log.php:98
+msgid "Sent"
+msgstr ""
+
+#: includes/class-admin.php:437
+#: includes/class-admin.php:923
+#: includes/class-dashboard-widget.php:328
+#: includes/class-list-table-campaigns.php:55
+msgid "Opens"
+msgstr ""
+
+#: includes/class-admin.php:437
+#: includes/class-admin.php:924
+#: includes/class-dashboard-widget.php:329
+#: includes/class-dashboard-widget.php:345
+#: includes/class-list-table-campaigns.php:56
+msgid "Clicks"
+msgstr ""
+
+#: includes/class-admin.php:444
+#: includes/class-list-table-campaigns.php:258
+msgid "One-off"
+msgstr ""
+
+#: includes/class-admin.php:447
+msgid "Daily"
+msgstr ""
+
+#: includes/class-admin.php:448
+msgid "Weekly"
+msgstr ""
+
+#: includes/class-admin.php:449
+msgid "Monthly"
+msgstr ""
+
+#: includes/class-admin.php:451
+#: includes/class-list-table-campaigns.php:257
+msgid "Recurring"
+msgstr ""
+
+#: includes/class-admin.php:474
+msgid "All emails"
+msgstr ""
+
+#: includes/class-admin.php:477
+msgid "No emails yet."
+msgstr ""
+
+#: includes/class-admin.php:480
+msgid "Type"
+msgstr ""
+
+#: includes/class-admin.php:494
+#: includes/class-list-table-log.php:64
+#: includes/class-list-table-log.php:99
+msgid "Failed"
+msgstr ""
+
+#: includes/class-admin.php:495
+#: includes/class-list-table-log.php:65
+#: includes/class-list-table-log.php:100
+msgid "Blocked"
+msgstr ""
+
+#: includes/class-admin.php:510
+msgid "A completed campaign cannot be deleted."
+msgstr ""
+
+#: includes/class-admin.php:520
+msgid "Add campaign"
+msgstr ""
+
+#: includes/class-admin.php:522
+msgid "Completed campaign"
+msgstr ""
+
+#: includes/class-admin.php:524
+msgid "Edit campaign"
+msgstr ""
+
+#: includes/class-admin.php:535
+msgid "SendGrid did not return hard bounces. The API key needs permission to read bounce suppressions."
+msgstr ""
+
+#: includes/class-admin.php:554
+msgid "Edit list"
+msgstr ""
+
+#: includes/class-admin.php:554
+msgid "Add list"
+msgstr ""
+
+#: includes/class-admin.php:582
+msgid "Edit subscriber"
+msgstr ""
+
+#: includes/class-admin.php:582
+msgid "Add subscriber"
+msgstr ""
+
+#: includes/class-admin.php:636
+msgid "Transactional mail has no unsubscribe link. Marketing mail includes the address, unsubscribe link, and preferences link. Published means the email is approved for a campaign or a test. Publishing does not send it. One-time or recurring is set on the campaign."
+msgstr ""
+
+#. translators: %s: number of failed log rows removed
+#: includes/class-admin.php:652
+#, php-format
+msgid "%s failed log item cleared. Sent and blocked rows were kept."
+msgid_plural "%s failed log items cleared. Sent and blocked rows were kept."
+msgstr[0] ""
+msgstr[1] ""
+
+#: includes/class-admin.php:660
+msgid "Each test, campaign batch, and system message that this plugin handles is one row. A blocked test is recorded and is not delivered."
+msgstr ""
+
+#: includes/class-admin.php:664
+msgid "Clear every failed log item? Sent and blocked rows stay."
+msgstr ""
+
+#: includes/class-admin.php:664
+msgid "Clear failed"
+msgstr ""
+
+#: includes/class-admin.php:674
+msgid "DK Newsletter for SendGrid is an independent plugin by DK New Media. It is not affiliated with, endorsed by, or sponsored by Twilio Inc., SendGrid, or Twilio SendGrid. Twilio, SendGrid, and Twilio SendGrid are trademarks of Twilio Inc. or its affiliates."
+msgstr ""
+
+#: includes/class-admin.php:680
+#: includes/class-admin.php:1122
+#: includes/class-admin.php:1171
+#: includes/class-admin.php:1422
+#: includes/class-campaigns.php:513
+msgid "Sending"
+msgstr ""
+
+#: includes/class-admin.php:681
+msgid "Sender"
+msgstr ""
+
+#: includes/class-admin.php:683
+msgid "WordPress email"
+msgstr ""
+
+#: includes/class-admin.php:684
+msgid "Testing"
+msgstr ""
+
+#: includes/class-admin.php:686
+msgid "Settings sections"
+msgstr ""
+
+#: includes/class-admin.php:693
+#: includes/class-admin.php:1129
+#: includes/class-admin.php:1184
+#: includes/class-admin.php:1435
+msgid "API key"
+msgstr ""
+
+#: includes/class-admin.php:697
+msgid "The API key is defined in wp-config.php as DKNM_NLSG_API_KEY. It is not stored in the database and is never shown on this page."
+msgstr ""
+
+#: includes/class-admin.php:701
+msgid "Show API key"
+msgstr ""
+
+#: includes/class-admin.php:701
+msgid "Hide API key"
+msgstr ""
+
+#: includes/class-admin.php:704
+msgid "A SendGrid API key is saved. The key is never shown on this page. Enter a new key to replace it, or check Remove API key and save to delete it."
+msgstr ""
+
+#: includes/class-admin.php:705
+msgid "Remove API key"
+msgstr ""
+
+#: includes/class-admin.php:707
+msgid "Paste a SendGrid API key. The plugin sends it only to api.sendgrid.com, and only after you save it. Keep it secret: anyone who has it can send mail from your SendGrid account. You can also define DKNM_NLSG_API_KEY in wp-config.php to keep the key out of the database."
+msgstr ""
+
+#: includes/class-admin.php:710
+msgid "Until a key is saved, and until sending is turned on, the plugin does not call SendGrid."
+msgstr ""
+
+#: includes/class-admin.php:712
+msgid "Enable sending"
+msgstr ""
+
+#: includes/class-admin.php:712
+msgid "When this is on, the mailer can call SendGrid and the hourly job sends a due campaign. When this is off, SendGrid is not called."
+msgstr ""
+
+#: includes/class-admin.php:713
+msgid "Skip hard bounces"
+msgstr ""
+
+#: includes/class-admin.php:713
+msgid "When this is on, a campaign checks SendGrid’s hard-bounce list before it sends and unsubscribes any address that has already hard-bounced. The hourly job also reads new hard bounces. When this is off, those checks are skipped and a hard-bounced address stays subscribed."
+msgstr ""
+
+#: includes/class-admin.php:717
+msgid "From name"
+msgstr ""
+
+#: includes/class-admin.php:718
+msgid "From email"
+msgstr ""
+
+#: includes/class-admin.php:719
+msgid "Reply-to"
+msgstr ""
+
+#: includes/class-admin.php:720
+msgid "Company name"
+msgstr ""
+
+#: includes/class-admin.php:721
+msgid "Postal address"
+msgstr ""
+
+#: includes/class-admin.php:721
+msgid "Required on every commercial message."
+msgstr ""
+
+#: includes/class-admin.php:722
+msgid "Privacy policy URL"
+msgstr ""
+
+#: includes/class-admin.php:722
+msgid "Required on every commercial message. The footer links here."
+msgstr ""
+
+#: includes/class-admin.php:726
+#: includes/class-messages.php:24
+msgid "Double opt-in"
+msgstr ""
+
+#: includes/class-admin.php:726
+msgid "When this is on, a new subscriber stays pending and receives the confirmation email. When this is off, a new subscriber is subscribed immediately and no confirmation email is sent."
+msgstr ""
+
+#: includes/class-admin.php:728
+msgid "Digest window (days)"
+msgstr ""
+
+#: includes/class-admin.php:728
+msgid "Previews and one-time digests use this many days. A daily, weekly, or monthly campaign uses that frequency."
+msgstr ""
+
+#: includes/class-admin.php:729
+msgid "Default list"
+msgstr ""
+
+#: includes/class-admin.php:730
+#: includes/class-admin.php:1259
+#: includes/class-formidable-action.php:118
+msgid "None"
+msgstr ""
+
+#: includes/class-admin.php:738
+msgid "Preference page"
+msgstr ""
+
+#: includes/class-admin.php:744
+msgid "Route WordPress email through SendGrid"
+msgstr ""
+
+#: includes/class-admin.php:744
+msgid "When this and sending are both on, WordPress email uses the transactional email you select and is sent through SendGrid. If SendGrid rejects a message, WordPress sends that message instead. When this is off, WordPress sends its own email."
+msgstr ""
+
+#: includes/class-admin.php:750
+msgid "Default test name"
+msgstr ""
+
+#: includes/class-admin.php:750
+msgid "Fills the preview name on each email. You can still change it there."
+msgstr ""
+
+#: includes/class-admin.php:751
+msgid "Default test email"
+msgstr ""
+
+#: includes/class-admin.php:751
+msgid "Fills the preview address and the send-test address. You can still change either one."
+msgstr ""
+
+#: includes/class-admin.php:753
+msgid "Save settings"
+msgstr ""
+
+#: includes/class-admin.php:818
+#: includes/class-admin.php:918
+#: includes/class-admin.php:967
+#: includes/class-admin.php:1232
+#: includes/class-admin.php:1374
+#: includes/class-admin.php:1533
+#: includes/class-list-table-campaigns.php:50
+#: includes/class-list-table-campaigns.php:63
+#: includes/class-list-table-emails.php:36
+#: includes/class-list-table-lists.php:36
+#: includes/class-list-table-subscribers.php:37
+#: assets/blocks.js:361
+#: assets/blocks.js:364
+msgid "Name"
+msgstr ""
+
+#: includes/class-admin.php:822
+msgid "Use {date_long} for the send date, {date} for YYYY-MM-DD, and {week} for the ISO week. A recurring campaign keeps the pattern. Each send fills in that week’s date, which is the name analytics should use."
+msgstr ""
+
+#: includes/class-admin.php:826
+msgid "Select an email"
+msgstr ""
+
+#: includes/class-admin.php:833
+#: includes/class-admin.php:843
+#: includes/class-admin.php:1243
+#: includes/class-campaigns.php:527
+#: includes/class-list-table-emails.php:165
+msgid "Draft"
+msgstr ""
+
+#: includes/class-admin.php:839
+#: includes/class-admin.php:1322
+msgid "Edit email"
+msgstr ""
+
+#: includes/class-admin.php:840
+msgid "A published email is approved for this campaign. Publishing it does not send it. A draft stays off this list."
+msgstr ""
+
+#: includes/class-admin.php:841
+#: includes/class-admin.php:1492
+#: includes/class-list-table-campaigns.php:66
+msgid "Send"
+msgstr ""
+
+#: includes/class-admin.php:844
+#: includes/class-campaigns.php:516
+msgid "Send immediately"
+msgstr ""
+
+#: includes/class-admin.php:845
+#: includes/class-campaigns.php:522
+msgid "Scheduled"
+msgstr ""
+
+#: includes/class-admin.php:846
+#: includes/class-campaigns.php:519
+msgid "Scheduled recurring"
+msgstr ""
+
+#: includes/class-admin.php:849
+#: includes/class-campaigns.php:525
+msgid "Paused"
+msgstr ""
+
+#: includes/class-admin.php:856
+msgid "Checks before sending"
+msgstr ""
+
+#: includes/class-admin.php:861
+msgid "Send immediately, a scheduled time, or a recurring schedule uses a published email. This screen does not send. The hourly job sends a due campaign from posts published during its frequency. Readers who would receive the same posts share one message. The full set goes first, and each smaller set finishes before the next. People with no matching posts are skipped."
+msgstr ""
+
+#: includes/class-admin.php:868
+msgid "Recurrence"
+msgstr ""
+
+#: includes/class-admin.php:873
+msgid "Day"
+msgstr ""
+
+#: includes/class-admin.php:874
+msgid "Time"
+msgstr ""
+
+#: includes/class-admin.php:875
+msgid "Weekly uses the day as Sunday = 0 through Saturday = 6. Monthly uses the day of the month, capped at 28."
+msgstr ""
+
+#: includes/class-admin.php:877
+msgid "Send time"
+msgstr ""
+
+#: includes/class-admin.php:881
+msgid "Link tags"
+msgstr ""
+
+#: includes/class-admin.php:882
+#: assets/blocks.js:412
+msgid "Source"
+msgstr ""
+
+#: includes/class-admin.php:883
+msgid "Medium"
+msgstr ""
+
+#: includes/class-admin.php:885
+msgid "Content"
+msgstr ""
+
+#: includes/class-admin.php:886
+msgid "These are added to every https link except unsubscribe and preferences. Leave campaign empty and a weekly newsletter uses weekly-digest- and the send date. {link} uses the last part of each address. A hyphen in content adds no content tag."
+msgstr ""
+
+#: includes/class-admin.php:890
+msgid "Save campaign"
+msgstr ""
+
+#: includes/class-admin.php:902
+msgid "This send is finished and cannot be edited."
+msgstr ""
+
+#: includes/class-admin.php:905
+msgid "Edit the active campaign"
+msgstr ""
+
+#: includes/class-admin.php:922
+msgid "Emails sent"
+msgstr ""
+
+#: includes/class-admin.php:925
+msgid "Unsubscribes"
+msgstr ""
+
+#: includes/class-admin.php:926
+msgid "Hard bounces"
+msgstr ""
+
+#: includes/class-admin.php:927
+msgid "Links"
+msgstr ""
+
+#: includes/class-admin.php:934
+msgid "Hard bounces were not read. The SendGrid API key needs permission to read bounce suppressions."
+msgstr ""
+
+#: includes/class-admin.php:937
+msgid "Clicked links were not read. The SendGrid API key needs permission to read email activity."
+msgstr ""
+
+#: includes/class-admin.php:950
+#: includes/class-list-table-campaigns.php:246
+msgid "—"
+msgstr ""
+
+#: includes/class-admin.php:968
+#: includes/class-list-table-lists.php:37
+msgid "Slug"
+msgstr ""
+
+#: includes/class-admin.php:969
+msgid "Description"
+msgstr ""
+
+#: includes/class-admin.php:971
+msgid "Save list"
+msgstr ""
+
+#: includes/class-admin.php:1000
+#: includes/class-public-front.php:387
+msgid "First name"
+msgstr ""
+
+#: includes/class-admin.php:1001
+#: includes/class-public-front.php:391
+msgid "Last name"
+msgstr ""
+
+#. translators: %s: unsubscribe reason
+#: includes/class-admin.php:1017
+#, php-format
+msgid "Reason: %s"
+msgstr ""
+
+#: includes/class-admin.php:1028
+#: includes/class-list-table-subscribers.php:39
+#: includes/class-public-front.php:311
+msgid "Topics"
+msgstr ""
+
+#: includes/class-admin.php:1029
+#: includes/class-admin.php:1378
+#: includes/class-admin.php:1535
+#: includes/class-list-table-subscribers.php:221
+msgid "All categories"
+msgstr ""
+
+#: includes/class-admin.php:1030
+msgid "Only selected categories"
+msgstr ""
+
+#: includes/class-admin.php:1031
+msgid "All categories, or at least one category. Saving with none selected unsubscribes this person."
+msgstr ""
+
+#: includes/class-admin.php:1040
+msgid "Adding someone here records consent from this admin action and creates a WordPress user with the subscriber role when the address is new."
+msgstr ""
+
+#: includes/class-admin.php:1042
+msgid "Save subscriber"
+msgstr ""
+
+#: includes/class-admin.php:1052
+#: includes/class-admin.php:1060
+msgid "Activity"
+msgstr ""
+
+#: includes/class-admin.php:1053
+msgid "Opens and clicks, newest first. A click shows the link, including unsubscribe and preferences. A click is also recorded as an open when the image did not load. Accepting a double opt-in confirmation is listed as Accepted, with the time and IP address."
+msgstr ""
+
+#: includes/class-admin.php:1055
+msgid "No opens, clicks, or confirmations yet."
+msgstr ""
+
+#: includes/class-admin.php:1059
+#: includes/class-list-table-log.php:35
+msgid "When"
+msgstr ""
+
+#: includes/class-admin.php:1062
+#: assets/blocks.js:301
+#: assets/blocks.js:324
+msgid "Link"
+msgstr ""
+
+#: includes/class-admin.php:1070
+msgid "Accepted"
+msgstr ""
+
+#: includes/class-admin.php:1072
+msgid "Open"
+msgstr ""
+
+#: includes/class-admin.php:1074
+#: includes/class-admin.php:1099
+#: includes/class-list-table-subscribers.php:64
+#: includes/class-renderer.php:615
+#: includes/class-stats.php:769
+#: includes/class-stats.php:792
+msgid "Unsubscribe"
+msgstr ""
+
+#: includes/class-admin.php:1076
+msgid "Hard bounce"
+msgstr ""
+
+#: includes/class-admin.php:1078
+msgid "Click"
+msgstr ""
+
+#: includes/class-admin.php:1116
+msgid "Add a subject before sending or scheduling."
+msgstr ""
+
+#. translators: %s: link to the Enable sending setting
+#: includes/class-admin.php:1121
+#: includes/class-admin.php:1170
+#: includes/class-admin.php:1421
+#, php-format
+msgid "%s is turned off."
+msgstr ""
+
+#. translators: %s: link to the API key setting
+#: includes/class-admin.php:1128
+#: includes/class-admin.php:1183
+#: includes/class-admin.php:1434
+#, php-format
+msgid "Add a SendGrid %s."
+msgstr ""
+
+#. translators: 1: company name setting link, 2: postal address setting link
+#: includes/class-admin.php:1136
+#, php-format
+msgid "Add a %1$s and %2$s. CAN-SPAM requires both before a marketing message is sent or scheduled."
+msgstr ""
+
+#: includes/class-admin.php:1142
+msgid "Publish the preferences page before a marketing message is sent or scheduled."
+msgstr ""
+
+#. translators: %s: privacy policy URL setting link
+#: includes/class-admin.php:1147
+#, php-format
+msgid "Add a %s before a marketing message is sent or scheduled."
+msgstr ""
+
+#: includes/class-admin.php:1166
+#: includes/class-admin.php:1417
+msgid "Sending is on."
+msgstr ""
+
+#: includes/class-admin.php:1179
+#: includes/class-admin.php:1430
+msgid "API key is saved."
+msgstr ""
+
+#: includes/class-admin.php:1193
+#: includes/class-admin.php:1444
+msgid "Company name and postal address are saved."
+msgstr ""
+
+#. translators: 1: company name setting link, 2: postal address setting link
+#: includes/class-admin.php:1197
+#: includes/class-admin.php:1448
+#, php-format
+msgid "Add a %1$s and %2$s."
+msgstr ""
+
+#: includes/class-admin.php:1207
+#: includes/class-admin.php:1458
+msgid "Preferences page is published."
+msgstr ""
+
+#: includes/class-admin.php:1208
+#: includes/class-admin.php:1459
+msgid "Publish the preferences page."
+msgstr ""
+
+#: includes/class-admin.php:1213
+#: includes/class-admin.php:1464
+msgid "Privacy policy URL is saved."
+msgstr ""
+
+#. translators: %s: privacy policy URL setting link
+#: includes/class-admin.php:1217
+#: includes/class-admin.php:1468
+#, php-format
+msgid "Add a %s."
+msgstr ""
+
+#: includes/class-admin.php:1244
+#: includes/class-list-table-emails.php:164
+msgid "Published"
+msgstr ""
+
+#: includes/class-admin.php:1246
+msgid "Published means this email is approved for a campaign or a test. Publishing does not send it. A draft cannot be selected or tested. One-time or recurring is set on the campaign."
+msgstr ""
+
+#: includes/class-admin.php:1247
+#: includes/class-admin.php:1867
+#: includes/class-list-table-emails.php:39
+#: includes/class-list-table-log.php:38
+msgid "Subject"
+msgstr ""
+
+#: includes/class-admin.php:1248
+msgid "Preheader"
+msgstr ""
+
+#: includes/class-admin.php:1249
+#: includes/class-list-table-emails.php:37
+msgid "Email type"
+msgstr ""
+
+#: includes/class-admin.php:1255
+msgid "Marketing adds the postal address, an unsubscribe link, a preferences link, and the privacy policy link. Transactional leaves those off."
+msgstr ""
+
+#: includes/class-admin.php:1257
+#: includes/class-list-table-emails.php:40
+msgid "System key"
+msgstr ""
+
+#: includes/class-admin.php:1264
+msgid "Transactional only. The confirm key is the double opt-in email. WordPress email uses the transactional email selected in Settings."
+msgstr ""
+
+#: includes/class-admin.php:1266
+msgid "Tags: {first_name} {last_name} {email} {site_name} {date} {date_long} {week} {unsubscribe_url} {preferences_url} {confirm_url}. Use the URL tags as a link address. Each reader gets their own page. Shortcodes in the content are rendered first, then these tags are filled in. Images stay PNG, GIF, or JPEG."
+msgstr ""
+
+#: includes/class-admin.php:1268
+msgid "Font"
+msgstr ""
+
+#: includes/class-admin.php:1271
+msgid "Arial, Helvetica"
+msgstr ""
+
+#: includes/class-admin.php:1272
+msgid "Georgia, Times New Roman"
+msgstr ""
+
+#: includes/class-admin.php:1273
+msgid "Verdana"
+msgstr ""
+
+#: includes/class-admin.php:1278
+msgid "Text color"
+msgstr ""
+
+#: includes/class-admin.php:1280
+msgid "Link color"
+msgstr ""
+
+#: includes/class-admin.php:1282
+msgid "Background"
+msgstr ""
+
+#: includes/class-admin.php:1284
+#: assets/blocks.js:198
+#: assets/blocks.js:302
+msgid "Width"
+msgstr ""
+
+#: includes/class-admin.php:1289
+msgid "These are written as inline styles. Email clients use this font stack. They do not load a web font."
+msgstr ""
+
+#: includes/class-admin.php:1291
+msgid "Save email"
+msgstr ""
+
+#: includes/class-admin.php:1322
+msgid "Add email"
+msgstr ""
+
+#: includes/class-admin.php:1332
+#: includes/class-admin.php:1366
+#: includes/class-admin.php:1511
+#: includes/class-admin.php:1542
+#: assets/editor.js:312
+msgid "Preview"
+msgstr ""
+
+#: includes/class-admin.php:1358
+msgid "Preview email"
+msgstr ""
+
+#: includes/class-admin.php:1360
+#: includes/class-admin.php:1544
+msgid "Email preview"
+msgstr ""
+
+#: includes/class-admin.php:1362
+msgid "Appearance"
+msgstr ""
+
+#: includes/class-admin.php:1363
+msgid "Light"
+msgstr ""
+
+#: includes/class-admin.php:1364
+msgid "Dark"
+msgstr ""
+
+#: includes/class-admin.php:1368
+msgid "This is the saved email. The name, address, and categories are filled into it as you edit them. Nothing is saved, and no subscriber is created."
+msgstr ""
+
+#: includes/class-admin.php:1379
+msgid "Categories"
+msgstr ""
+
+#: includes/class-admin.php:1385
+msgid "Leave All categories checked, or clear it and choose topics. A digest with no matching post is not sent."
+msgstr ""
+
+#: includes/class-admin.php:1411
+msgid "Email is approved for sending."
+msgstr ""
+
+#: includes/class-admin.php:1411
+msgid "A draft is not approved. Publish the email before a test can use it. Publishing does not send it."
+msgstr ""
+
+#: includes/class-admin.php:1412
+msgid "Subject is set."
+msgstr ""
+
+#: includes/class-admin.php:1413
+msgid "The saved email is what this preview shows."
+msgstr ""
+
+#: includes/class-admin.php:1477
+#: includes/class-admin.php:1502
+msgid "Test address is valid."
+msgstr ""
+
+#: includes/class-admin.php:1502
+#: includes/class-subscribers.php:218
+msgid "Enter a valid email address."
+msgstr ""
+
+#: includes/class-admin.php:1510
+#: includes/class-list-table-campaigns.php:233
+#: includes/class-list-table-emails.php:145
+#: includes/class-list-table-lists.php:145
+#: includes/class-list-table-subscribers.php:179
+msgid "Edit"
+msgstr ""
+
+#: includes/class-admin.php:1541
+msgid "Leave All categories checked, or clear it and choose topics. A newsletter with no matching post is not sent to that person. Preview does not send."
+msgstr ""
+
+#: includes/class-admin.php:1548
+#: includes/class-admin.php:1576
+msgid "Send test"
+msgstr ""
+
+#. translators: %s: link to the Enable sending setting
+#: includes/class-admin.php:1553
+#, php-format
+msgid "Tests stay off while %s."
+msgstr ""
+
+#: includes/class-admin.php:1573
+msgid "Send to"
+msgstr ""
+
+#: includes/class-admin.php:1573
+msgid "One address. The message is rendered with the name, email, and categories in Preview, then addressed to this inbox."
+msgstr ""
+
+#: includes/class-admin.php:1575
+msgid "A newsletter uses those topics. If none of them have a post in the digest window, the test is not sent."
+msgstr ""
+
+#: includes/class-admin.php:1602
+msgid "Choose a published transactional email for WordPress mail, or create one and publish it."
+msgstr ""
+
+#: includes/class-admin.php:1663
+msgid "That subscriber no longer exists."
+msgstr ""
+
+#: includes/class-admin.php:1700
+#: includes/class-campaigns.php:133
+msgid "This campaign has been sent and cannot be edited."
+msgstr ""
+
+#: includes/class-admin.php:1742
+msgid "Select a published email. A draft is not approved, and publishing does not send it."
+msgstr ""
+
+#: includes/class-admin.php:1745
+msgid "Choose a send time."
+msgstr ""
+
+#: includes/class-admin.php:1825
+#: includes/class-messages.php:229
+#: includes/class-renderer.php:342
+msgid "Reader"
+msgstr ""
+
+#: includes/class-admin.php:1860
+msgid "Standard messages"
+msgstr ""
+
+#: includes/class-admin.php:1861
+msgid "The email template supplies the layout. These fields are the subject and the message the reader sees. Write {button:Label|{tag}} on its own line for a link. That line becomes a button, with the address in small type underneath. A button whose link is empty is left out. Other WordPress mail keeps the words WordPress wrote, and a link in that mail is drawn the same way."
+msgstr ""
+
+#: includes/class-admin.php:1884
+msgid "When this is on, a pending subscriber gets one Opt-in reminder a day, with the same confirm link, for the number of days below. Each one says how many days are left, and the last one says it is the final reminder. Reminders stop when they confirm, unsubscribe, bounce, or are deleted. After the last day they stay pending and nothing more is sent. Only confirmation emails sent after this is turned on are followed. When this is off, no reminders are sent. The wording is Opt-in reminder on the WordPress email tab."
+msgstr ""
+
+#: includes/class-admin.php:1885
+msgid "Opt-in reminders"
+msgstr ""
+
+#: includes/class-admin.php:1886
+msgid "Reminder days"
+msgstr ""
+
+#: includes/class-admin.php:1886
+msgid "One reminder a day for this many days after the confirmation email (1 to 30)."
+msgstr ""
+
+#. translators: 1: pending count, 2: oldest date, 3: newest date
+#: includes/class-admin.php:1889
+#, php-format
+msgid "Pending now: %1$d (signed up %2$s to %3$s)."
+msgstr ""
+
+#. translators: 1: date, 2: count, 3: count
+#: includes/class-admin.php:1897
+#, php-format
+msgid "On since %1$s. Being followed: %2$d. Due now: %3$d."
+msgstr ""
+
+#: includes/class-admin.php:1928
+msgid "Transactional email"
+msgstr ""
+
+#: includes/class-admin.php:1930
+msgid "Select a transactional email"
+msgstr ""
+
+#: includes/class-admin.php:1935
+msgid "Required while WordPress email is routed through SendGrid. This email supplies the layout. The standard messages below supply the words. A draft cannot be selected."
+msgstr ""
+
+#: includes/class-admin.php:1937
+msgid "There is no published transactional email yet."
+msgstr ""
+
+#: includes/class-admin.php:1939
+msgid "Add a transactional email"
+msgstr ""
+
+#: includes/class-admin.php:1991
+msgid "Saved."
+msgstr ""
+
+#: includes/class-admin.php:1992
+msgid "Deleted."
+msgstr ""
+
+#: includes/class-admin.php:1993
+msgid "Email duplicated. No message was sent."
+msgstr ""
+
+#: includes/class-admin.php:1994
+msgid "Subscriber confirmed. No email was sent."
+msgstr ""
+
+#: includes/class-admin.php:2012
+msgid "Add New"
+msgstr ""
+
+#: includes/class-admin.php:2040
+msgid "Search"
+msgstr ""
+
+#: includes/class-admin.php:2072
+msgid "Enter a valid test address. Nothing was sent."
+msgstr ""
+
+#: includes/class-admin.php:2091
+msgid "Save the email before sending a test."
+msgstr ""
+
+#: includes/class-admin.php:2107
+#: includes/class-admin.php:2144
+msgid "A draft is not approved for sending. Publish the email first. Publishing does not send it."
+msgstr ""
+
+#: includes/class-admin.php:2127
+msgid "Save the campaign before sending a test."
+msgstr ""
+
+#: includes/class-admin.php:2165
+msgid "This subscriber would not receive this newsletter. None of their topics had a post in the current window. The test was not sent."
+msgstr ""
+
+#. translators: %s: email address
+#: includes/class-admin.php:2234
+#, php-format
+msgid "Test sent to %s."
+msgstr ""
+
+#: includes/class-campaigns.php:115
+msgid "A campaign needs a name."
+msgstr ""
+
+#: includes/class-campaigns.php:510
+msgid "Completed"
+msgstr ""
+
+#: includes/class-dashboard-widget.php:36
+msgid "Email Metrics"
+msgstr ""
+
+#: includes/class-dashboard-widget.php:63
+#: includes/class-dashboard-widget.php:108
+msgid "Latest Campaign"
+msgstr ""
+
+#: includes/class-dashboard-widget.php:66
+msgid "No marketing campaign has been sent."
+msgstr ""
+
+#: includes/class-dashboard-widget.php:81
+msgid "subscribers at the end of this period. The change is since it started."
+msgstr ""
+
+#. translators: %s: number of pending subscribers
+#: includes/class-dashboard-widget.php:84
+#, php-format
+msgid "%s pending, not counted as a subscriber."
+msgid_plural "%s pending, not counted as subscribers."
+msgstr[0] ""
+msgstr[1] ""
+
+#: includes/class-dashboard-widget.php:100
+#: includes/class-list-table-log.php:113
+msgid "System"
+msgstr ""
+
+#: includes/class-dashboard-widget.php:101
+#: includes/class-installer.php:423
+#: includes/class-types.php:21
+msgid "Transactional"
+msgstr ""
+
+#: includes/class-dashboard-widget.php:102
+#: includes/class-installer.php:533
+#: includes/class-types.php:22
+msgid "Marketing"
+msgstr ""
+
+#: includes/class-dashboard-widget.php:160
+msgid "You cannot view these totals."
+msgstr ""
+
+#: includes/class-dashboard-widget.php:164
+msgid "That date range is not available."
+msgstr ""
+
+#: includes/class-dashboard-widget.php:198
+msgid "Date range"
+msgstr ""
+
+#: includes/class-dashboard-widget.php:212
+msgid "No subscribers in this period."
+msgstr ""
+
+#: includes/class-dashboard-widget.php:238
+msgid "Subscribed list size, with pending shown separately"
+msgstr ""
+
+#. translators: 1: subscribed count, 2: pending count
+#: includes/class-dashboard-widget.php:260
+#, php-format
+msgid "%1$s subscribers, %2$s pending"
+msgstr ""
+
+#: includes/class-dashboard-widget.php:276
+msgid "List size"
+msgstr ""
+
+#: includes/class-dashboard-widget.php:276
+msgid "Period"
+msgstr ""
+
+#: includes/class-dashboard-widget.php:325
+msgid "Unique Opens"
+msgstr ""
+
+#: includes/class-dashboard-widget.php:326
+msgid "Unique Clicks"
+msgstr ""
+
+#: includes/class-dashboard-widget.php:330
+#: includes/class-list-table-campaigns.php:57
+msgid "Unsubs"
+msgstr ""
+
+#: includes/class-dashboard-widget.php:334
+#: includes/class-dashboard-widget.php:336
+msgid "Opens and clicks count each subscriber once. The percentage uses messages sent. Each link counts a subscriber once. Unsubscribe and preference visits count as clicks."
+msgstr ""
+
+#: includes/class-dashboard-widget.php:348
+msgid "No clicks yet."
+msgstr ""
+
+#: includes/class-dashboard-widget.php:352
+msgid "Page"
+msgstr ""
+
+#: includes/class-email-blocks.php:103
+#: assets/blocks.js:401
+msgid "Tools"
+msgstr ""
+
+#: includes/class-email-blocks.php:438
+#: includes/class-email-blocks.php:461
+msgid "Nothing scheduled."
+msgstr ""
+
+#: includes/class-email-blocks.php:952
+msgid "Hello {first_name}"
+msgstr ""
+
+#: includes/class-email-blocks.php:953
+msgid "Here is this week’s digest from {site_name}."
+msgstr ""
+
+#: includes/class-email-blocks.php:957
+msgid "Latest from {site_name}"
+msgstr ""
+
+#: includes/class-email-blocks.php:980
+msgid "Hello {first_name},"
+msgstr ""
+
+#: includes/class-email-blocks.php:981
+msgid "Here is a note from {site_name}."
+msgstr ""
+
+#: includes/class-email-images.php:67
+msgid "Email images must be a PNG, GIF, or JPEG. WebP is not displayed by most email clients."
+msgstr ""
+
+#: includes/class-formidable-action.php:28
+msgid "Add the person to a list"
+msgstr ""
+
+#: includes/class-formidable-action.php:30
+#: includes/class-public-front.php:406
+msgid "Subscribe"
+msgstr ""
+
+#: includes/class-formidable-action.php:63
+msgid "Select a list"
+msgstr ""
+
+#: includes/class-formidable-action.php:68
+msgid "Email field"
+msgstr ""
+
+#: includes/class-formidable-action.php:69
+msgid "First name field"
+msgstr ""
+
+#: includes/class-formidable-action.php:70
+msgid "Last name field"
+msgstr ""
+
+#: includes/class-formidable-action.php:72
+msgid "On submit, the selected email is added to that list. No message is sent from this action. Double opt-in still applies. A name field with separate first and last inputs can be chosen for both name settings. A single text field fills only the setting where it is selected."
+msgstr ""
+
+#: includes/class-formidable-action.php:125
+msgid "first"
+msgstr ""
+
+#: includes/class-formidable-action.php:127
+msgid "last"
+msgstr ""
+
+#: includes/class-installer.php:352
+#: includes/class-types.php:23
+msgid "Newsletter"
+msgstr ""
+
+#: includes/class-installer.php:354
+msgid "Default list."
+msgstr ""
+
+#: includes/class-installer.php:366
+msgid "Hi {first_name},"
+msgstr ""
+
+#: includes/class-installer.php:366
+msgid "Update your topics"
+msgstr ""
+
+#: includes/class-installer.php:370
+msgid "Digest"
+msgstr ""
+
+#: includes/class-installer.php:376
+msgid "This week"
+msgstr ""
+
+#: includes/class-installer.php:385
+msgid "System email"
+msgstr ""
+
+#: includes/class-installer.php:423
+#: includes/class-installer.php:440
+msgid "Weekly digest"
+msgstr ""
+
+#: includes/class-installer.php:425
+#: includes/class-installer.php:442
+msgid "A few things worth your time from {site_name}."
+msgstr ""
+
+#: includes/class-installer.php:488
+msgid "Confirm subscription"
+msgstr ""
+
+#: includes/class-installer.php:494
+#: includes/class-messages.php:26
+msgid "Confirm your subscription to {site_name}"
+msgstr ""
+
+#: includes/class-installer.php:495
+msgid "Confirm your address to receive email from {site_name}."
+msgstr ""
+
+#: includes/class-installer.php:540
+msgid "A note from {site_name}."
+msgstr ""
+
+#: includes/class-list-table-campaigns.php:38
+msgid "No completed campaigns."
+msgstr ""
+
+#: includes/class-list-table-campaigns.php:41
+msgid "No active campaigns."
+msgstr ""
+
+#: includes/class-list-table-campaigns.php:53
+msgid "Sent at"
+msgstr ""
+
+#: includes/class-list-table-campaigns.php:58
+msgid "Bounces"
+msgstr ""
+
+#: includes/class-list-table-campaigns.php:91
+msgid "Move to draft"
+msgstr ""
+
+#: includes/class-list-table-campaigns.php:93
+msgid "Pause"
+msgstr ""
+
+#: includes/class-list-table-campaigns.php:94
+#: includes/class-list-table-campaigns.php:234
+#: includes/class-list-table-emails.php:61
+#: includes/class-list-table-emails.php:147
+#: includes/class-list-table-lists.php:61
+#: includes/class-list-table-lists.php:146
+#: includes/class-list-table-subscribers.php:65
+#: includes/class-list-table-subscribers.php:186
+msgid "Delete"
+msgstr ""
+
+#: includes/class-list-table-campaigns.php:110
+msgid "Active Campaigns"
+msgstr ""
+
+#: includes/class-list-table-campaigns.php:111
+msgid "Completed Campaigns"
+msgstr ""
+
+#: includes/class-list-table-campaigns.php:124
+msgid "Filter by email type"
+msgstr ""
+
+#: includes/class-list-table-campaigns.php:126
+msgid "All email types"
+msgstr ""
+
+#: includes/class-list-table-campaigns.php:131
+#: includes/class-list-table-lists.php:84
+#: includes/class-list-table-subscribers.php:109
+msgid "Filter"
+msgstr ""
+
+#: includes/class-list-table-campaigns.php:142
+msgid "Select at least one campaign."
+msgstr ""
+
+#. translators: %s: number of campaigns
+#: includes/class-list-table-campaigns.php:170
+#, php-format
+msgid "%s campaign updated."
+msgid_plural "%s campaigns updated."
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: %s: number of campaigns
+#: includes/class-list-table-campaigns.php:180
+#, php-format
+msgid "%s campaign was left unchanged."
+msgid_plural "%s campaigns were left unchanged."
+msgstr[0] ""
+msgstr[1] ""
+
+#: includes/class-list-table-campaigns.php:227
+msgid "View"
+msgstr ""
+
+#: includes/class-list-table-emails.php:27
+msgid "No emails found."
+msgstr ""
+
+#: includes/class-list-table-emails.php:41
+msgid "Updated"
+msgstr ""
+
+#: includes/class-list-table-emails.php:81
+#: includes/class-list-table-log.php:62
+#: includes/class-list-table-subscribers.php:85
+msgid "All"
+msgstr ""
+
+#: includes/class-list-table-emails.php:96
+msgid "Select at least one email."
+msgstr ""
+
+#. translators: %s: number of emails
+#: includes/class-list-table-emails.php:106
+#, php-format
+msgid "%s email deleted."
+msgid_plural "%s emails deleted."
+msgstr[0] ""
+msgstr[1] ""
+
+#: includes/class-list-table-emails.php:146
+msgid "Duplicate"
+msgstr ""
+
+#: includes/class-list-table-lists.php:27
+msgid "No lists found."
+msgstr ""
+
+#: includes/class-list-table-lists.php:41
+#: includes/class-list-table-subscribers.php:41
+msgid "Created"
+msgstr ""
+
+#: includes/class-list-table-lists.php:78
+msgid "Filter by subscribers"
+msgstr ""
+
+#: includes/class-list-table-lists.php:81
+msgid "Has subscribers"
+msgstr ""
+
+#: includes/class-list-table-lists.php:82
+msgid "Empty"
+msgstr ""
+
+#: includes/class-list-table-lists.php:94
+msgid "Select at least one list."
+msgstr ""
+
+#. translators: %s: number of lists
+#: includes/class-list-table-lists.php:104
+#, php-format
+msgid "%s list deleted."
+msgid_plural "%s lists deleted."
+msgstr[0] ""
+msgstr[1] ""
+
+#: includes/class-list-table-log.php:27
+msgid "No sends yet. A test is recorded here even when sending is off."
+msgstr ""
+
+#: includes/class-list-table-log.php:37
+msgid "Kind"
+msgstr ""
+
+#: includes/class-list-table-log.php:39
+msgid "To"
+msgstr ""
+
+#: includes/class-list-table-log.php:40
+msgid "Count"
+msgstr ""
+
+#: includes/class-list-table-log.php:41
+msgid "Detail"
+msgstr ""
+
+#: includes/class-list-table-log.php:111
+msgid "Test"
+msgstr ""
+
+#: includes/class-list-table-subscribers.php:27
+msgid "No subscribers found."
+msgstr ""
+
+#: includes/class-list-table-subscribers.php:40
+msgid "WordPress user"
+msgstr ""
+
+#: includes/class-list-table-subscribers.php:62
+msgid "Mark subscribed"
+msgstr ""
+
+#: includes/class-list-table-subscribers.php:63
+#: includes/class-list-table-subscribers.php:195
+msgid "Confirm"
+msgstr ""
+
+#: includes/class-list-table-subscribers.php:102
+msgid "Filter by list"
+msgstr ""
+
+#: includes/class-list-table-subscribers.php:120
+msgid "Select at least one subscriber."
+msgstr ""
+
+#. translators: %s: number of subscribers
+#: includes/class-list-table-subscribers.php:138
+#, php-format
+msgid "%s subscriber updated."
+msgid_plural "%s subscribers updated."
+msgstr[0] ""
+msgstr[1] ""
+
+#: includes/class-list-table-subscribers.php:184
+msgid "Preference Page"
+msgstr ""
+
+#: includes/class-lists.php:41
+msgid "A list needs a name."
+msgstr ""
+
+#: includes/class-mailer.php:58
+msgid "That API key is not a SendGrid key. It was not saved."
+msgstr ""
+
+#: includes/class-mailer.php:70
+msgid "SendGrid could not be reached. The key was not saved."
+msgstr ""
+
+#: includes/class-mailer.php:74
+msgid "SendGrid rejected that API key. It was not saved."
+msgstr ""
+
+#. translators: %d: HTTP status
+#: includes/class-mailer.php:81
+#, php-format
+msgid "SendGrid returned HTTP %d. The key was not saved."
+msgstr ""
+
+#: includes/class-mailer.php:89
+msgid "That API key cannot send mail. It was not saved."
+msgstr ""
+
+#: includes/class-mailer.php:115
+msgid "Sending is turned off. The message was not delivered."
+msgstr ""
+
+#: includes/class-mailer.php:122
+msgid "Add a SendGrid API key before sending."
+msgstr ""
+
+#: includes/class-mailer.php:129
+msgid "Publish the email preferences page before sending a marketing message. The message was not delivered."
+msgstr ""
+
+#: includes/class-mailer.php:137
+msgid "Add a privacy policy URL before sending a marketing message. The message was not delivered."
+msgstr ""
+
+#: includes/class-mailer.php:195
+msgid "The message could not be encoded for SendGrid."
+msgstr ""
+
+#. translators: %d: HTTP status
+#: includes/class-mailer.php:220
+#, php-format
+msgid "SendGrid returned HTTP %d. The message was not accepted."
+msgstr ""
+
+#: includes/class-mailer.php:254
+msgid "Set a valid From address before sending."
+msgstr ""
+
+#: includes/class-mailer.php:260
+#: includes/class-mailer.php:278
+msgid "There is nobody to send this message to."
+msgstr ""
+
+#: includes/class-mailer.php:263
+msgid "SendGrid accepts at most 1,000 personalizations in one request."
+msgstr ""
+
+#: includes/class-mailer.php:290
+msgid "The message needs a subject."
+msgstr ""
+
+#: includes/class-mailer.php:294
+msgid "The message has no body."
+msgstr ""
+
+#: includes/class-mailer.php:402
+#: includes/class-mailer.php:410
+msgid "An attachment could not be read."
+msgstr ""
+
+#: includes/class-mailer.php:406
+msgid "An attachment is larger than SendGrid accepts."
+msgstr ""
+
+#: includes/class-messages.php:25
+msgid "Sent when double opt-in is on. Tags: {first_name} {email} {site_name} {confirm_url}."
+msgstr ""
+
+#: includes/class-messages.php:27
+msgid ""
+"Hi {first_name},\n"
+"\n"
+"Confirm your address to receive email from {site_name}.\n"
+"\n"
+"{button:Confirm subscription|{confirm_url}}\n"
+"\n"
+"If you did not ask for this, you can ignore this message."
+msgstr ""
+
+#: includes/class-messages.php:30
+msgid "Opt-in reminder"
+msgstr ""
+
+#: includes/class-messages.php:31
+msgid "Sent once a day while a subscriber is pending, when Opt-in reminders is on (Subscribers tab). Tags: {first_name} {email} {site_name} {confirm_url} {days_left} {days_left_text} (\"3 days\" or \"1 day\") {deadline_note} (the days-left sentence, or the final-reminder sentence) {final_label} (\"Final reminder: \" on the last one, otherwise empty) {reminder_number} {reminder_total}."
+msgstr ""
+
+#: includes/class-messages.php:32
+msgid "{final_label}Please confirm your subscription to {site_name}"
+msgstr ""
+
+#: includes/class-messages.php:33
+msgid ""
+"Hi {first_name},\n"
+"\n"
+"You asked to receive email from {site_name}, but your address is not confirmed yet. We will not send you anything until you confirm.\n"
+"\n"
+"{deadline_note}\n"
+"\n"
+"{button:Confirm subscription|{confirm_url}}\n"
+"\n"
+"If you did not ask for this, you can ignore this message."
+msgstr ""
+
+#: includes/class-messages.php:36
+msgid "Lost password"
+msgstr ""
+
+#: includes/class-messages.php:37
+msgid "Replaces the WordPress password email. Tags: {site_name} {user_login} {reset_url} {requester_note}."
+msgstr ""
+
+#: includes/class-messages.php:38
+msgid "[{site_name}] Password Reset"
+msgstr ""
+
+#: includes/class-messages.php:39
+msgid ""
+"Someone requested a password reset for {user_login} on {site_name}.\n"
+"\n"
+"If you did not ask for this, you can ignore this message. Nothing will change.\n"
+"\n"
+"{button:Reset password|{reset_url}}\n"
+"\n"
+"{requester_note}"
+msgstr ""
+
+#: includes/class-messages.php:42
+msgid "New account"
+msgstr ""
+
+#: includes/class-messages.php:43
+msgid "Replaces the login-details email sent to a new account. Tags: {site_name} {user_login} {reset_url}."
+msgstr ""
+
+#: includes/class-messages.php:44
+msgid "[{site_name}] Login Details"
+msgstr ""
+
+#: includes/class-messages.php:45
+msgid ""
+"An account was created for you on {site_name}.\n"
+"\n"
+"Username: {user_login}\n"
+"\n"
+"{button:Set your password|{reset_url}}"
+msgstr ""
+
+#: includes/class-messages.php:48
+msgid "New account, to the admin"
+msgstr ""
+
+#: includes/class-messages.php:49
+msgid "Replaces the new-account notice sent to the site admin. Tags: {site_name} {user_login} {email}."
+msgstr ""
+
+#: includes/class-messages.php:50
+msgid "[{site_name}] New User Registration"
+msgstr ""
+
+#: includes/class-messages.php:51
+msgid ""
+"A new account was registered on {site_name}.\n"
+"\n"
+"Username: {user_login}\n"
+"Email: {email}"
+msgstr ""
+
+#: includes/class-messages.php:54
+msgid "Comment moderation"
+msgstr ""
+
+#: includes/class-messages.php:55
+msgid "Replaces the moderation email. Tags: {site_name} {post_title} {author_line} {comment} {post_url} {approve_url} {trash_url} {spam_url} {waiting_note} {moderation_url}."
+msgstr ""
+
+#: includes/class-messages.php:56
+msgid "[{site_name}] Please moderate: \"{post_title}\""
+msgstr ""
+
+#: includes/class-messages.php:57
+msgid ""
+"A new comment on \"{post_title}\" is waiting for your approval.\n"
+"\n"
+"{author_line}\n"
+"\n"
+"{comment}\n"
+"\n"
+"{button:View post|{post_url}}\n"
+"\n"
+"{button:Approve|{approve_url}}\n"
+"\n"
+"{button:Trash|{trash_url}}\n"
+"\n"
+"{button:Spam|{spam_url}}\n"
+"\n"
+"{waiting_note}\n"
+"\n"
+"{button:Moderation panel|{moderation_url}}"
+msgstr ""
+
+#. translators: %s: comment author name
+#: includes/class-messages.php:203
+#, php-format
+msgid "%s wrote:"
+msgstr ""
+
+#. translators: %s: IP address
+#: includes/class-messages.php:213
+#, php-format
+msgid "This request came from %s."
+msgstr ""
+
+#: includes/class-messages.php:235
+msgid "3 days"
+msgstr ""
+
+#: includes/class-messages.php:236
+msgid "You have 3 days left to confirm before we stop asking."
+msgstr ""
+
+#: includes/class-messages.php:241
+msgid "A sample post"
+msgstr ""
+
+#: includes/class-messages.php:242
+msgid "A reader wrote:"
+msgstr ""
+
+#: includes/class-messages.php:243
+msgid "This is the comment."
+msgstr ""
+
+#: includes/class-messages.php:249
+msgid "This request came from 203.0.113.10."
+msgstr ""
+
+#: includes/class-messages.php:250
+msgid "Currently 1 comment is waiting for approval. Please visit the moderation panel:"
+msgstr ""
+
+#: includes/class-messages.php:317
+#: includes/class-messages.php:341
+msgid "View comment"
+msgstr ""
+
+#: includes/class-messages.php:318
+msgid "Approve comment"
+msgstr ""
+
+#: includes/class-messages.php:319
+msgid "Trash comment"
+msgstr ""
+
+#: includes/class-messages.php:320
+msgid "Delete comment"
+msgstr ""
+
+#: includes/class-messages.php:321
+msgid "Mark as spam"
+msgstr ""
+
+#: includes/class-messages.php:322
+#: includes/class-messages.php:323
+msgid "Visit website"
+msgstr ""
+
+#: includes/class-messages.php:335
+msgid "View comments"
+msgstr ""
+
+#: includes/class-messages.php:338
+msgid "Moderate comments"
+msgstr ""
+
+#: includes/class-messages.php:344
+msgid "Reset password"
+msgstr ""
+
+#: includes/class-messages.php:347
+msgid "Log in"
+msgstr ""
+
+#: includes/class-messages.php:350
+msgid "View post"
+msgstr ""
+
+#: includes/class-messages.php:355
+msgid "Open link"
+msgstr ""
+
+#: includes/class-public-front.php:83
+#: includes/class-renderer.php:616
+msgid "Email Preferences"
+msgstr ""
+
+#: includes/class-public-front.php:245
+msgid "Open the preferences link from your email. That link identifies the address these topics belong to."
+msgstr ""
+
+#. translators: %s: subscriber email address
+#: includes/class-public-front.php:292
+#, php-format
+msgid "Topics for %s. Unsubscribe from all turns every other choice off. Choose All posts, or at least one topic, to receive messages. A post in more than one topic is included once."
+msgstr ""
+
+#: includes/class-public-front.php:297
+msgid "Unsubscribe from all"
+msgstr ""
+
+#: includes/class-public-front.php:300
+msgid "What to include"
+msgstr ""
+
+#: includes/class-public-front.php:303
+msgid "All posts"
+msgstr ""
+
+#: includes/class-public-front.php:307
+msgid "Only the topics I select"
+msgstr ""
+
+#: includes/class-public-front.php:320
+msgid "A topic includes its subcategories."
+msgstr ""
+
+#: includes/class-public-front.php:322
+msgid "Save topics"
+msgstr ""
+
+#: includes/class-public-front.php:342
+msgid "This form is not attached to a list yet."
+msgstr ""
+
+#: includes/class-public-front.php:348
+#: includes/class-public-front.php:507
+msgid "That form expired. Reload the page and try again."
+msgstr ""
+
+#: includes/class-public-front.php:350
+msgid "Consent is required before you can join the list."
+msgstr ""
+
+#: includes/class-public-front.php:365
+msgid "Check your email and confirm your address."
+msgstr ""
+
+#: includes/class-public-front.php:367
+msgid "You are on the list as pending. A confirmation email is not sent while sending is off. An administrator can confirm you from Subscribers."
+msgstr ""
+
+#: includes/class-public-front.php:369
+msgid "You are subscribed. No email was sent."
+msgstr ""
+
+#. translators: %s: company or site name
+#: includes/class-public-front.php:400
+#, php-format
+msgid "I agree to receive email from %s. I can unsubscribe at any time."
+msgstr ""
+
+#: includes/class-public-front.php:498
+msgid "You are subscribed."
+msgstr ""
+
+#: includes/class-public-front.php:501
+msgid "Your topics are saved. Nothing was emailed. A post that belongs to more than one topic is included once."
+msgstr ""
+
+#: includes/class-public-front.php:504
+msgid "You are unsubscribed from all. No further messages will be sent to this address."
+msgstr ""
+
+#: includes/class-public-front.php:515
+msgid "This unsubscribe link is not valid."
+msgstr ""
+
+#: includes/class-public-front.php:579
+msgid "This link is not valid."
+msgstr ""
+
+#: includes/class-public-front.php:597
+msgid "This confirmation link is not valid."
+msgstr ""
+
+#. translators: %d: number of days
+#: includes/class-reminders.php:40
+#, php-format
+msgid "%d day"
+msgid_plural "%d days"
+msgstr[0] ""
+msgstr[1] ""
+
+#: includes/class-reminders.php:46
+#: includes/class-renderer.php:607
+#: includes/class-sender.php:365
+#: includes/class-subscribers.php:328
+msgid "there"
+msgstr ""
+
+#: includes/class-reminders.php:55
+msgid "This is your final reminder. After today we will stop asking."
+msgstr ""
+
+#. translators: %s: "3 days"
+#: includes/class-reminders.php:58
+#, php-format
+msgid "You have %s left to confirm before we stop asking."
+msgstr ""
+
+#: includes/class-reminders.php:61
+msgid "Final reminder: "
+msgstr ""
+
+#: includes/class-renderer.php:276
+msgid "Message body"
+msgstr ""
+
+#: includes/class-renderer.php:532
+msgid "Continue reading"
+msgstr ""
+
+#. translators: %s: list name
+#: includes/class-renderer.php:590
+#, php-format
+msgid "You are receiving this because you subscribed to %s."
+msgstr ""
+
+#: includes/class-renderer.php:593
+msgid "You are receiving this because you subscribed."
+msgstr ""
+
+#. translators: %s: company or site name
+#: includes/class-renderer.php:596
+#, php-format
+msgid "This is an account message from %s."
+msgstr ""
+
+#. translators: %s: company or site name
+#: includes/class-renderer.php:602
+#, php-format
+msgid "This is a promotional message from %s."
+msgstr ""
+
+#: includes/class-renderer.php:617
+msgid "Privacy policy"
+msgstr ""
+
+#: includes/class-sender.php:91
+msgid "Publish the campaign email before it can be sent."
+msgstr ""
+
+#: includes/class-sender.php:107
+msgid "The completed campaign row could not be saved, so this send did not start."
+msgstr ""
+
+#: includes/class-stats.php:98
+msgid "Today"
+msgstr ""
+
+#: includes/class-stats.php:99
+msgid "Week"
+msgstr ""
+
+#: includes/class-stats.php:100
+msgid "Month"
+msgstr ""
+
+#: includes/class-stats.php:101
+msgid "Year"
+msgstr ""
+
+#: includes/class-stats.php:102
+msgid "All Time"
+msgstr ""
+
+#: includes/class-stats.php:777
+#: includes/class-stats.php:803
+#: includes/class-subscribers.php:127
+msgid "Preferences"
+msgstr ""
+
+#: includes/class-stats.php:884
+msgid "Home"
+msgstr ""
+
+#: includes/class-subscribers.php:128
+msgid "Admin"
+msgstr ""
+
+#: includes/class-subscribers.php:129
+msgid "No topics"
+msgstr ""
+
+#: includes/class-subscribers.php:240
+msgid "This address is unsubscribed. Confirm the resubscribe from the subscriber screen."
+msgstr ""
+
+#: includes/class-subscribers.php:285
+msgid "The subscriber could not be saved."
+msgstr ""
+
+#: includes/class-subscribers.php:310
+msgid "That subscriber is not waiting for confirmation."
+msgstr ""
+
+#: includes/class-subscribers.php:316
+msgid "Sending is turned off. The confirmation was not delivered."
+msgstr ""
+
+#: includes/class-subscribers.php:324
+#: includes/class-subscribers.php:361
+msgid "Publish the confirmation email before sending it."
+msgstr ""
+
+#: includes/class-templates.php:142
+msgid "A template needs a name."
+msgstr ""
+
+#: includes/class-templates.php:231
+msgid "copy"
+msgstr ""
+
+#. translators: 1: campaign name, 2: utm source, 3: utm medium, 4: utm campaign
+#: includes/class-tracking.php:34
+#, php-format
+msgid "This send the name is “%1$s”. Links are tagged source %2$s, medium %3$s, campaign %4$s."
+msgstr ""
+
+#: assets/blocks.js:87
+#: assets/blocks.js:295
+msgid "Choose image"
+msgstr ""
+
+#: assets/blocks.js:88
+msgid "Use this image"
+msgstr ""
+
+#: assets/blocks.js:99
+msgid "Email images must be a PNG, GIF, or JPEG."
+msgstr ""
+
+#: assets/blocks.js:119
+#: assets/blocks.js:128
+msgid "Email Section"
+msgstr ""
+
+#: assets/blocks.js:131
+msgid "Padding"
+msgstr ""
+
+#: assets/blocks.js:134
+msgid "Header"
+msgstr ""
+
+#: assets/blocks.js:135
+msgid "Intro"
+msgstr ""
+
+#: assets/blocks.js:136
+msgid "Normal"
+msgstr ""
+
+#: assets/blocks.js:137
+msgid "Tight"
+msgstr ""
+
+#: assets/blocks.js:138
+msgid "Footer"
+msgstr ""
+
+#: assets/blocks.js:144
+msgid "Align"
+msgstr ""
+
+#: assets/blocks.js:147
+msgid "Left"
+msgstr ""
+
+#: assets/blocks.js:148
+msgid "Center"
+msgstr ""
+
+#: assets/blocks.js:154
+msgid "Corners"
+msgstr ""
+
+#: assets/blocks.js:157
+msgid "Square"
+msgstr ""
+
+#: assets/blocks.js:158
+msgid "Round top"
+msgstr ""
+
+#: assets/blocks.js:159
+msgid "Round bottom"
+msgstr ""
+
+#: assets/blocks.js:172
+msgid "Email Columns"
+msgstr ""
+
+#: assets/blocks.js:189
+#: assets/blocks.js:198
+msgid "Email Column"
+msgstr ""
+
+#: assets/blocks.js:209
+msgid "Email Card"
+msgstr ""
+
+#: assets/blocks.js:223
+#: assets/blocks.js:230
+msgid "Email Heading"
+msgstr ""
+
+#: assets/blocks.js:231
+msgid "Level"
+msgstr ""
+
+#: assets/blocks.js:244
+msgid "Heading"
+msgstr ""
+
+#: assets/blocks.js:254
+#: assets/blocks.js:260
+msgid "Email Text"
+msgstr ""
+
+#: assets/blocks.js:261
+msgid "Style"
+msgstr ""
+
+#: assets/blocks.js:264
+msgid "Body"
+msgstr ""
+
+#: assets/blocks.js:265
+msgid "Small"
+msgstr ""
+
+#: assets/blocks.js:266
+msgid "Eyebrow"
+msgstr ""
+
+#: assets/blocks.js:267
+msgid "Pill"
+msgstr ""
+
+#: assets/blocks.js:268
+msgid "Muted"
+msgstr ""
+
+#: assets/blocks.js:276
+msgid "Text"
+msgstr ""
+
+#: assets/blocks.js:286
+#: assets/blocks.js:297
+msgid "Email Image"
+msgstr ""
+
+#: assets/blocks.js:295
+msgid "Replace image"
+msgstr ""
+
+#: assets/blocks.js:299
+msgid "Address"
+msgstr ""
+
+#: assets/blocks.js:300
+msgid "Alt text"
+msgstr ""
+
+#: assets/blocks.js:304
+msgid "Round"
+msgstr ""
+
+#: assets/blocks.js:309
+msgid "No image yet. Choose a PNG, GIF, or JPEG."
+msgstr ""
+
+#: assets/blocks.js:318
+#: assets/blocks.js:324
+msgid "Email Button"
+msgstr ""
+
+#: assets/blocks.js:332
+msgid "Button label"
+msgstr ""
+
+#: assets/blocks.js:342
+msgid "Email Divider"
+msgstr ""
+
+#: assets/blocks.js:352
+#: assets/blocks.js:359
+msgid "Email Byline"
+msgstr ""
+
+#: assets/blocks.js:360
+msgid "Photo"
+msgstr ""
+
+#: assets/blocks.js:362
+msgid "Role"
+msgstr ""
+
+#: assets/blocks.js:384
+msgid "Email Articles"
+msgstr ""
+
+#: assets/blocks.js:386
+msgid "Articles for this reader, newest first. Someone with no matching topic is skipped."
+msgstr ""
+
+#: assets/blocks.js:390
+msgid "Email Message"
+msgstr ""
+
+#: assets/blocks.js:392
+msgid "The message body. A campaign’s text, or the WordPress system email, lands here."
+msgstr ""
+
+#: assets/blocks.js:396
+#: assets/blocks.js:411
+#: assets/blocks.js:417
+msgid "Email List"
+msgstr ""
+
+#: assets/blocks.js:473
+#: assets/blocks.js:479
+msgid "Email Footer"
+msgstr ""
+
+#: assets/blocks.js:479
+msgid "Note"
+msgstr ""
+
+#: assets/blocks.js:482
+msgid "Address, unsubscribe, preferences, and privacy policy"
+msgstr ""
+
+#: assets/editor.js:151
+msgid "Type / to choose a block"
+msgstr ""
+
+#: assets/editor.js:291
+msgid "Toggle block inserter"
+msgstr ""
+
+#: assets/editor.js:301
+msgid "Document Overview"
+msgstr ""
+
+#: assets/editor.js:306
+msgid "Save"
+msgstr ""
+
+#: assets/editor.js:322
+msgctxt "panel button label"
+msgid "Settings"
+msgstr ""
+
+#: assets/editor.js:330
+msgid "List view"
+msgstr ""
+
+#: assets/editor.js:351
+msgid "Block"
+msgstr ""
+
+#: assets/editor.js:380
+msgid "Add a section"
+msgstr ""
+
+#: blocks/button/block.json
+msgctxt "block title"
+msgid "Email Button"
+msgstr ""
+
+#: blocks/byline/block.json
+msgctxt "block title"
+msgid "Email Byline"
+msgstr ""
+
+#: blocks/card/block.json
+msgctxt "block title"
+msgid "Email Card"
+msgstr ""
+
+#: blocks/column/block.json
+msgctxt "block title"
+msgid "Email Column"
+msgstr ""
+
+#: blocks/columns/block.json
+msgctxt "block title"
+msgid "Email Columns"
+msgstr ""
+
+#: blocks/content/block.json
+msgctxt "block title"
+msgid "Email Message"
+msgstr ""
+
+#: blocks/divider/block.json
+msgctxt "block title"
+msgid "Email Divider"
+msgstr ""
+
+#: blocks/feed/block.json
+msgctxt "block title"
+msgid "Email List"
+msgstr ""
+
+#: blocks/footer/block.json
+msgctxt "block title"
+msgid "Email Footer"
+msgstr ""
+
+#: blocks/group/block.json
+msgctxt "block title"
+msgid "Email Section"
+msgstr ""
+
+#: blocks/heading/block.json
+msgctxt "block title"
+msgid "Email Heading"
+msgstr ""
+
+#: blocks/image/block.json
+msgctxt "block title"
+msgid "Email Image"
+msgstr ""
+
+#: blocks/paragraph/block.json
+msgctxt "block title"
+msgid "Email Text"
+msgstr ""
+
+#: blocks/posts/block.json
+msgctxt "block title"
+msgid "Email Articles"
+msgstr ""

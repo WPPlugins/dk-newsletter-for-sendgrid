@@ -1,0 +1,12 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 3,
+	"name": "dknm-nlsg/column",
+	"title": "Email Column",
+	"category": "dknm-nlsg",
+	"parent": [ "dknm-nlsg/columns" ],
+	"textdomain": "dk-newsletter-for-sendgrid",
+	"attributes": {
+		"width": { "type": "string", "default": "50%" }
+	}
+}

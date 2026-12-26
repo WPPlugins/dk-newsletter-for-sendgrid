@@ -1,0 +1,16 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 3,
+	"name": "dknm-nlsg/image",
+	"title": "Email Image",
+	"category": "dknm-nlsg",
+	"textdomain": "dk-newsletter-for-sendgrid",
+	"attributes": {
+		"url": { "type": "string", "default": "" },
+		"alt": { "type": "string", "default": "" },
+		"href": { "type": "string", "default": "" },
+		"width": { "type": "number", "default": 200 },
+		"align": { "type": "string", "default": "center" },
+		"round": { "type": "boolean", "default": false }
+	}
+}

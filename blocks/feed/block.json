@@ -1,0 +1,11 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 3,
+	"name": "dknm-nlsg/feed",
+	"title": "Email List",
+	"category": "dknm-nlsg",
+	"textdomain": "dk-newsletter-for-sendgrid",
+	"attributes": {
+		"source": { "type": "string", "default": "tools" }
+	}
+}

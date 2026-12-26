@@ -1,0 +1,644 @@
+.dknm-nlsg-stats {
+	display: grid;
+	grid-template-columns: repeat(auto-fit, minmax(10rem, 1fr));
+	gap: 12px;
+	margin: 16px 0;
+}
+
+.dknm-nlsg-stat {
+	background: #fff;
+	border: 1px solid #dcdcde;
+	padding: 12px 14px;
+}
+
+.dknm-nlsg-stat strong {
+	display: block;
+	font-size: 1.6rem;
+	line-height: 1.2;
+}
+
+/* The home widget is one dashboard column, so three stats share that width. */
+#dknm_nlsg_list_growth .dknm-nlsg-stats {
+	grid-template-columns: repeat(3, minmax(0, 1fr));
+	gap: 8px;
+}
+
+#dknm_nlsg_list_growth .dknm-nlsg-stat {
+	padding: 8px 6px;
+	min-width: 0;
+}
+
+#dknm_nlsg_list_growth .dknm-nlsg-stat span,
+#dknm_nlsg_list_growth .dknm-nlsg-stat em {
+	display: block;
+	font-size: 11px;
+	line-height: 1.3;
+}
+
+#dknm_nlsg_list_growth .dknm-nlsg-stat strong {
+	font-size: 1.15rem;
+}
+
+#dknm_nlsg_campaigns .inside {
+	overflow-x: auto;
+}
+
+.dknm-nlsg-scheduler {
+	margin-top: 16px;
+}
+
+.dknm-nlsg-periods {
+	display: flex;
+	gap: 4px;
+	margin: 0 0 12px;
+	padding: 3px;
+	background: #f0f0f1;
+	border-radius: 8px;
+}
+
+.dknm-nlsg-periods a {
+	flex: 1;
+	min-width: 0;
+	text-align: center;
+	text-decoration: none;
+	color: #50575e;
+	font-size: 12px;
+	line-height: 1.2;
+	padding: 6px 4px;
+	border-radius: 6px;
+}
+
+.dknm-nlsg-periods a:hover,
+.dknm-nlsg-periods a:focus {
+	color: #1d2327;
+	background: #fff;
+}
+
+.dknm-nlsg-periods a.is-current {
+	background: #fff;
+	color: #2271b1;
+	font-weight: 600;
+	box-shadow: 0 1px 2px rgba(0, 0, 0, .08);
+}
+
+.dknm-nlsg-periods.is-loading {
+	opacity: 0.55;
+	pointer-events: none;
+}
+
+.dknm-nlsg-dash-heading {
+	margin: 1.25rem 0 0.5rem;
+	padding: 0;
+	font-size: 14px;
+}
+
+#dknm_nlsg_list_growth .inside > h3.dknm-nlsg-dash-heading:first-of-type {
+	font-weight: 600;
+	color: #1d2327;
+}
+
+.dknm-nlsg-dash-heading:first-child {
+	margin-top: 0;
+}
+
+#dashboard-widgets .inside h3.dknm-nlsg-dash-section,
+#dknm_nlsg_list_growth h3.dknm-nlsg-dash-section,
+#dknm_nlsg_emails_sent h3.dknm-nlsg-dash-section {
+	margin: 1.5rem 0 0.75rem;
+	padding-top: 0.85rem;
+	border-top: 1px solid #c3c4c7;
+	font-size: 14px;
+	font-weight: 600;
+	color: #1d2327;
+}
+
+.dknm-nlsg-dash-total {
+	margin: 12px 0 4px;
+}
+
+.dknm-nlsg-clicks {
+	table-layout: fixed;
+	width: 100%;
+	margin-top: 8px;
+}
+
+.dknm-nlsg-clicks th:last-child,
+.dknm-nlsg-clicks td:last-child {
+	width: 4.5rem;
+	text-align: right;
+	white-space: nowrap;
+}
+
+#dknm_nlsg_list_growth .dknm-nlsg-clicks th:last-child,
+#dknm_nlsg_list_growth .dknm-nlsg-clicks td:last-child {
+	width: 6.75rem;
+}
+
+.dknm-nlsg-clicks td:first-child {
+	overflow: hidden;
+	text-overflow: ellipsis;
+	white-space: nowrap;
+}
+
+.dknm-nlsg-clicks td:first-child a,
+.dknm-nlsg-clicks td:first-child span {
+	display: inline-block;
+	max-width: 100%;
+	overflow: hidden;
+	text-overflow: ellipsis;
+	white-space: nowrap;
+	vertical-align: bottom;
+}
+
+.dknm-nlsg-dash-total strong {
+	font-size: 1.6rem;
+}
+
+.dknm-nlsg-pending-note {
+	color: #8a5a00;
+	font-weight: 600;
+}
+
+.dknm-nlsg-chart-key {
+	display: flex;
+	gap: 16px;
+	margin: 8px 0 0;
+	color: #50575e;
+	font-size: 12px;
+}
+
+.dknm-nlsg-swatch {
+	display: inline-block;
+	width: 10px;
+	height: 10px;
+	margin-right: 4px;
+	vertical-align: -1px;
+}
+
+.dknm-nlsg-swatch-subscribed {
+	background: #1d4e89;
+}
+
+.dknm-nlsg-swatch-pending {
+	background: #dba617;
+}
+
+.dknm-nlsg-chart-frame {
+	border: 1px solid #c3c4c7;
+	background: #fff;
+	padding: 8px 8px 4px;
+	margin: 8px 0 4px;
+}
+
+.dknm-nlsg-chart {
+	width: 100%;
+	height: auto;
+	display: block;
+}
+
+.dknm-nlsg-chart-data {
+	position: absolute;
+	width: 1px;
+	height: 1px;
+	overflow: hidden;
+	clip: rect(0 0 0 0);
+}
+
+.dknm-nlsg-campaign-name span,
+.dknm-nlsg-stat em {
+	color: #646970;
+	font-style: normal;
+}
+
+.dknm-nlsg-activity td:last-child {
+	max-width: 28rem;
+	overflow: hidden;
+	text-overflow: ellipsis;
+	white-space: nowrap;
+}
+
+.wp-list-table.widefat thead th.column-sent,
+.wp-list-table.widefat tfoot th.column-sent,
+.wp-list-table.widefat tbody td.column-sent,
+.wp-list-table.widefat thead th.column-opens,
+.wp-list-table.widefat tfoot th.column-opens,
+.wp-list-table.widefat tbody td.column-opens,
+.wp-list-table.widefat thead th.column-clicks,
+.wp-list-table.widefat tfoot th.column-clicks,
+.wp-list-table.widefat tbody td.column-clicks,
+.wp-list-table.widefat thead th.column-unsubs,
+.wp-list-table.widefat tfoot th.column-unsubs,
+.wp-list-table.widefat tbody td.column-unsubs,
+.wp-list-table.widefat thead th.column-bounces,
+.wp-list-table.widefat tfoot th.column-bounces,
+.wp-list-table.widefat tbody td.column-bounces {
+	width: 5.5rem;
+	text-align: right;
+}
+
+td.column-clicks {
+	overflow: visible;
+	position: relative;
+}
+
+.dknm-nlsg-click-tip {
+	position: relative;
+	cursor: help;
+	border-bottom: 1px dotted currentColor;
+}
+
+.dknm-nlsg-click-tip-list {
+	display: none;
+	position: absolute;
+	z-index: 100;
+	right: 0;
+	top: calc(100% + 6px);
+	width: 280px;
+	padding: 8px 10px;
+	background: #1d2327;
+	color: #fff;
+	text-align: left;
+	font-size: 12px;
+	font-weight: 400;
+	line-height: 1.35;
+	white-space: normal;
+	box-shadow: 0 2px 8px rgba(0, 0, 0, .25);
+}
+
+.dknm-nlsg-click-tip:hover .dknm-nlsg-click-tip-list,
+.dknm-nlsg-click-tip:focus .dknm-nlsg-click-tip-list,
+.dknm-nlsg-click-tip:focus-within .dknm-nlsg-click-tip-list {
+	display: block;
+}
+
+.dknm-nlsg-click-tip-row {
+	display: flex;
+	gap: 12px;
+	justify-content: space-between;
+	align-items: baseline;
+	padding: 3px 0;
+}
+
+.dknm-nlsg-click-tip-row span,
+.dknm-nlsg-click-tip-row a {
+	overflow: hidden;
+	text-overflow: ellipsis;
+	white-space: nowrap;
+	color: inherit;
+}
+
+.dknm-nlsg-click-tip-row strong {
+	flex: 0 0 auto;
+	font-weight: 600;
+}
+
+/* WordPress widens the home dashboard to three columns between 1500px and 1800px.
+   Send → Dashboard only fills two columns, so keep those two equal. */
+body.toplevel_page_dknm-nlsg #wpbody-content #dashboard-widgets.columns-1 #postbox-container-1,
+body.toplevel_page_dknm-nlsg #wpbody-content #dashboard-widgets.columns-1 #postbox-container-2 {
+	float: none;
+	width: 100%;
+}
+
+body.toplevel_page_dknm-nlsg #wpbody-content #dashboard-widgets.columns-2 #postbox-container-1 {
+	float: left;
+	width: 49.5%;
+}
+
+body.toplevel_page_dknm-nlsg #wpbody-content #dashboard-widgets.columns-2 #postbox-container-2 {
+	float: right;
+	width: 50.5%;
+}
+
+body.toplevel_page_dknm-nlsg #wpbody-content #dashboard-widgets #postbox-container-3,
+body.toplevel_page_dknm-nlsg #wpbody-content #dashboard-widgets #postbox-container-4 {
+	display: none;
+}
+
+#dknm_nlsg_campaigns table {
+	width: 100%;
+}
+
+.dknm-nlsg-bars {
+	display: flex;
+	align-items: flex-end;
+	gap: 8px;
+	height: 140px;
+	margin: 12px 0 24px;
+}
+
+.dknm-nlsg-bars div {
+	flex: 1;
+	background: #1d4e89;
+	min-height: 2px;
+	position: relative;
+}
+
+.dknm-nlsg-bars span {
+	position: absolute;
+	top: -1.2rem;
+	left: 0;
+	right: 0;
+	text-align: center;
+	font-size: 11px;
+}
+
+.dknm-nlsg-editor .form-table th {
+	width: 12rem;
+}
+
+.dknm-nlsg-preview {
+	width: 100%;
+	min-height: 480px;
+	border: 1px solid #dcdcde;
+	background: #fff;
+	margin-top: 12px;
+}
+
+.dknm-nlsg-settings-tabs {
+	margin-top: 12px;
+}
+
+.dknm-nlsg-settings-panel {
+	display: none;
+}
+
+.dknm-nlsg-settings-panel.is-active {
+	display: block;
+}
+
+.dknm-nlsg-settings-panel .form-table {
+	margin-top: 0;
+}
+
+.dknm-nlsg-warn {
+	border-left: 4px solid #dba617;
+	background: #fff;
+	padding: 8px 12px;
+	margin: 12px 0;
+}
+
+.dknm-nlsg-checks {
+	margin: 12px 0;
+	padding: 0;
+	list-style: none;
+}
+
+.dknm-nlsg-check {
+	display: flex;
+	gap: 6px;
+	align-items: flex-start;
+	margin: 0 0 8px;
+}
+
+.dknm-nlsg-check .dashicons {
+	width: 20px;
+	height: 20px;
+	font-size: 20px;
+}
+
+.dknm-nlsg-check.is-ok .dashicons {
+	color: #1e7a32;
+}
+
+.dknm-nlsg-check.is-bad .dashicons {
+	color: #b32d2e;
+}
+
+.dknm-nlsg-schedule-checks {
+	margin-top: 12px;
+	max-width: 520px;
+}
+
+html:has(body.dknm-nlsg-preview-screen),
+body.dknm-nlsg-preview-screen {
+	overflow: hidden;
+}
+
+body.dknm-nlsg-preview-screen #wpfooter,
+body.dknm-nlsg-preview-screen #wpbody-content {
+	padding-bottom: 0;
+}
+
+body.dknm-nlsg-preview-screen #wpfooter {
+	display: none;
+}
+
+body.dknm-nlsg-preview-screen .wrap.dknm-nlsg-bare {
+	position: fixed;
+	top: 32px;
+	right: 0;
+	bottom: 0;
+	left: 160px;
+	z-index: 1;
+	display: flex;
+	flex-direction: column;
+	height: auto;
+	margin: 0;
+	overflow: hidden;
+}
+
+body.folded.dknm-nlsg-preview-screen .wrap.dknm-nlsg-bare {
+	left: 36px;
+}
+
+body.dknm-nlsg-preview-screen .wrap.dknm-nlsg-bare > .notice {
+	margin: 8px 12px;
+	flex: 0 0 auto;
+}
+
+.dknm-nlsg-preview-layout {
+	display: flex;
+	flex: 1 1 auto;
+	align-items: stretch;
+	min-height: 0;
+	height: 100%;
+	background: #eef2f7;
+}
+
+.dknm-nlsg-preview-layout iframe {
+	flex: 1 1 auto;
+	align-self: stretch;
+	min-width: 0;
+	min-height: 0;
+	width: 100%;
+	height: 100%;
+	border: 0;
+	background: #fff;
+	color-scheme: only light;
+}
+
+.dknm-nlsg-preview-side {
+	width: 320px;
+	flex: 0 0 320px;
+	align-self: stretch;
+	display: flex;
+	flex-direction: column;
+	min-height: 0;
+	height: auto;
+	overflow: hidden;
+	background: #fff;
+	border-left: 1px solid #dcdcde;
+	padding: 16px;
+	box-sizing: border-box;
+}
+
+.dknm-nlsg-scheme {
+	display: flex;
+	flex: 0 0 auto;
+	gap: 4px;
+	margin: 0 0 12px;
+	padding: 3px;
+	background: #f0f0f1;
+	border-radius: 8px;
+}
+
+.dknm-nlsg-scheme-choice {
+	flex: 1;
+	margin: 0;
+	border: 0;
+	background: transparent;
+	color: #50575e;
+	font-size: 12px;
+	line-height: 1.2;
+	font-weight: 400;
+	text-align: center;
+	padding: 6px 4px;
+	border-radius: 6px;
+	cursor: pointer;
+}
+
+.dknm-nlsg-scheme-choice:hover,
+.dknm-nlsg-scheme-choice:focus {
+	color: #1d2327;
+	background: #fff;
+}
+
+.dknm-nlsg-scheme-choice.is-current {
+	background: #fff;
+	color: #2271b1;
+	font-weight: 600;
+	box-shadow: 0 1px 2px rgba(0, 0, 0, .08);
+}
+
+.dknm-nlsg-preview-layout.is-dark,
+.dknm-nlsg-preview-layout.is-dark iframe {
+	background: #0b1220;
+}
+
+.dknm-nlsg-preview-kicker {
+	margin: 0;
+	font-size: 12px;
+	font-weight: 600;
+	text-transform: uppercase;
+	letter-spacing: 0.04em;
+	color: #646970;
+}
+
+.dknm-nlsg-preview-side h2 {
+	margin: 4px 0 8px;
+	font-size: 18px;
+}
+
+.dknm-nlsg-preview-fields {
+	flex: 1;
+	min-height: 0;
+	overflow: auto;
+}
+
+.dknm-nlsg-preview-side > .dknm-nlsg-checks {
+	flex: 0 0 auto;
+	max-height: 9.5rem;
+	overflow: auto;
+	margin-bottom: 8px;
+}
+
+.dknm-nlsg-preview-fields label {
+	display: block;
+	font-weight: 600;
+	margin: 14px 0 4px;
+}
+
+.dknm-nlsg-preview-fields input:not([type="checkbox"]),
+.dknm-nlsg-preview-fields select {
+	width: 100%;
+	max-width: 100%;
+}
+
+.dknm-nlsg-preview-fields .dknm-nlsg-preview-all {
+	display: flex;
+	align-items: center;
+	gap: 6px;
+	font-weight: 400;
+}
+
+.dknm-nlsg-preview-fields .dknm-nlsg-preview-all input {
+	width: 16px;
+	height: 16px;
+	flex: 0 0 16px;
+	margin: 0;
+}
+
+.dknm-nlsg-preview-send {
+	width: 100%;
+	margin-top: 4px;
+}
+
+@media only screen and (max-width: 960px) {
+	body.auto-fold.dknm-nlsg-preview-screen .wrap.dknm-nlsg-bare {
+		left: 36px;
+	}
+}
+
+@media screen and (max-width: 782px) {
+	body.dknm-nlsg-preview-screen .wrap.dknm-nlsg-bare,
+	body.auto-fold.dknm-nlsg-preview-screen .wrap.dknm-nlsg-bare,
+	body.folded.dknm-nlsg-preview-screen .wrap.dknm-nlsg-bare {
+		top: 46px;
+		left: 0;
+	}
+}
+
+#dknm-nlsg-settings-form tr[id] {
+	scroll-margin-top: 46px;
+}
+
+#dknm-nlsg-settings-form tr:target {
+	background: #f0f6fc;
+	outline: 1px solid #2271b1;
+}
+
+.dknm-nlsg-secret {
+	position: relative;
+	display: inline-block;
+}
+
+.dknm-nlsg-secret input {
+	padding-right: 34px !important;
+}
+
+.dknm-nlsg-secret .dknm-nlsg-secret-toggle {
+	position: absolute;
+	right: 4px;
+	top: 50%;
+	transform: translateY(-50%);
+	background: none;
+	border: 0;
+	padding: 4px 6px;
+	cursor: pointer;
+	color: #50575e;
+	line-height: 1;
+}
+
+.dknm-nlsg-secret .dknm-nlsg-secret-toggle:hover,
+.dknm-nlsg-secret .dknm-nlsg-secret-toggle:focus {
+	color: #2271b1;
+	outline: 0;
+}
+
+.dknm-nlsg-secret .dknm-nlsg-secret-toggle .dashicons {
+	width: 18px;
+	height: 18px;
+	font-size: 18px;
+	line-height: 1;
+}
